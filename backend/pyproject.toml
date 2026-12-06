@@ -6,7 +6,9 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi>=0.141.1",
+    "pillow>=13.0.0",
     "psycopg[binary]>=3.3.6",
+    "python-multipart>=0.0.34",
     "sqlmodel>=0.0.48",
     "uvicorn>=0.54.0",
 ]

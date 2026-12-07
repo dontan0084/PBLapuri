@@ -587,7 +587,7 @@ export default function DiaryForm({
                 fontSize="xs"
                 color="gray.500"
               >
-                絵日記は8列・最大120文字
+                絵日記は8列・最大135文字
               </Text>
 
               <Text
@@ -610,7 +610,7 @@ export default function DiaryForm({
                 fontSize="sm"
                 mt={2}
               >
-                文字数を120文字以内にしてください。
+                文字数を135文字以内にしてください。
               </Text>
             )}
           </Box>

@@ -104,7 +104,7 @@ export default function DiaryCard({
       {/* 添付画像 */}
       {imageUrl && (
         <Box
-          bg="#f7f3e9"
+          bg="#f4f7fc"
           borderRadius="lg"
           p={3}
           mb={5}

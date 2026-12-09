@@ -72,14 +72,14 @@ export default function HomePage() {
       <Box mb={8}>
         <Heading
           size="2xl"
-          color="#48392b"
+          color="#2b3448"
           mb={2}
         >
           日記一覧
         </Heading>
 
-        <Text color="#8a7968">
-          毎日の思い出を、ひとつずつ。
+        <Text color="#686b8a">
+          
         </Text>
       </Box>
 
@@ -91,9 +91,9 @@ export default function HomePage() {
           gap={3}
           py={12}
         >
-          <Spinner color="#806448" />
+          <Spinner color="#484a80" />
 
-          <Text color="#70563d">
+          <Text color="#483d70">
             日記を読み込んでいます...
           </Text>
         </Flex>
@@ -138,32 +138,32 @@ export default function HomePage() {
             p={{ base: 6, md: 10 }}
             borderRadius="xl"
             border="1px solid"
-            borderColor="#e5dccd"
+            borderColor="#cdd8e5"
             textAlign="center"
             boxShadow="sm"
           >
             <Text fontSize="5xl" mb={4}>
-              📔
+              
             </Text>
 
             <Heading
               size="lg"
-              color="#70563d"
+              color="#3d4570"
               mb={3}
             >
               まだ日記がありません
             </Heading>
 
-            <Text color="#8a7968" mb={6}>
+            <Text color="#686e8a" mb={6}>
               最初の絵日記を書いてみましょう。
             </Text>
 
             <Button
               asChild
-              bg="#806448"
+              bg="#485980"
               color="white"
               size="lg"
-              _hover={{ bg: "#694f38" }}
+              _hover={{ bg: "#384869" }}
             >
               <Link href="/diaries/new">
                 最初の日記を書く
@@ -178,7 +178,7 @@ export default function HomePage() {
         diaries.length > 0 && (
           <>
             <Text
-              color="#8a7968"
+              color="#686f8a"
               fontSize="sm"
               mb={4}
             >

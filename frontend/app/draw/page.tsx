@@ -46,13 +46,13 @@ export default function DrawPage() {
         <Box>
           <Heading
             size="2xl"
-            color="#48392b"
+            color="#2b2b48"
             mb={2}
           >
             お絵描き機能のテスト
           </Heading>
 
-          <Text color="#8a7968">
+          <Text color="#6a688a">
             絵を描いてPNG画像に変換できるか確認します。
           </Text>
         </Box>
@@ -68,18 +68,18 @@ export default function DrawPage() {
             p={6}
             borderRadius="xl"
             border="1px solid"
-            borderColor="#e5dccd"
+            borderColor="#cecde5"
           >
             <Stack gap={4}>
-              <Heading size="lg" color="#70563d">
+              <Heading size="lg" color="#3d4970">
                 PNG変換成功
               </Heading>
 
-              <Text fontSize="sm" color="#625444">
+              <Text fontSize="sm" color="#464462">
                 ファイル名：{fileName}
               </Text>
 
-              <Text fontSize="sm" color="#625444">
+              <Text fontSize="sm" color="#444962">
                 サイズ：{(fileSize / 1024).toFixed(1)} KB
               </Text>
 

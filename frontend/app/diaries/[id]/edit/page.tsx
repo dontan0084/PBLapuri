@@ -77,7 +77,7 @@ function EditDiary({ id }: { id: string }) {
           <Button
             asChild
             variant="ghost"
-            color="#806448"
+            color="#485880"
           >
             <Link href={`/diaries/${id}`}>
               ← 日記詳細へ戻る
@@ -88,13 +88,13 @@ function EditDiary({ id }: { id: string }) {
         <Box>
           <Heading
             size="2xl"
-            color="#48392b"
+            color="#2b3248"
             mb={2}
           >
             絵日記を編集する
           </Heading>
 
-          <Text color="#8a7968">
+          <Text color="#686d8a">
             保存した日記の内容を変更できます。
           </Text>
         </Box>
@@ -107,8 +107,8 @@ function EditDiary({ id }: { id: string }) {
             gap={3}
             py={12}
           >
-            <Spinner color="#806448" />
-            <Text color="#70563d">
+            <Spinner color="#485380" />
+            <Text color="#3d4670">
               日記を読み込んでいます...
             </Text>
           </Flex>

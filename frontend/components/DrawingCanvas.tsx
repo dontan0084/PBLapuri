@@ -334,7 +334,7 @@ export default function DrawingCanvas({
     <Box
       bg="white"
       border="1px solid"
-      borderColor="#e5dccd"
+      borderColor="#cfcde5"
       borderRadius="xl"
       p={{ base: 3, md: 6 }}
     >
@@ -349,9 +349,9 @@ export default function DrawingCanvas({
           <Text
             fontSize="lg"
             fontWeight="bold"
-            color="#70563d"
+            color="#3e3d70"
           >
-            🎨 お絵描きキャンバス
+            お絵描きするところ
           </Text>
 
           <Text
@@ -365,7 +365,7 @@ export default function DrawingCanvas({
         {/* 描画領域 */}
         <Box
           border="2px solid"
-          borderColor="#d9cfc0"
+          borderColor="#c0d0d9"
           borderRadius="lg"
           overflow="hidden"
           width="100%"
@@ -399,13 +399,13 @@ export default function DrawingCanvas({
             size="sm"
             bg={
               tool === "pen"
-                ? "#806448"
+                ? "#485080"
                 : "white"
             }
             color={
               tool === "pen"
                 ? "white"
-                : "#70563d"
+                : "#3d4b70"
             }
             variant={
               tool === "pen"
@@ -414,7 +414,7 @@ export default function DrawingCanvas({
             }
             onClick={() => setTool("pen")}
           >
-            ✏️ ペン
+            ペン
           </Button>
 
           <Button
@@ -422,13 +422,13 @@ export default function DrawingCanvas({
             size="sm"
             bg={
               tool === "eraser"
-                ? "#806448"
+                ? "#4d4880"
                 : "white"
             }
             color={
               tool === "eraser"
                 ? "white"
-                : "#70563d"
+                : "#4d4880"
             }
             variant={
               tool === "eraser"
@@ -444,7 +444,7 @@ export default function DrawingCanvas({
             type="button"
             size="sm"
             variant="outline"
-            color="#70563d"
+            color="#3d4070"
             disabled={historyCount <= 1}
             onClick={handleUndo}
           >
@@ -466,7 +466,7 @@ export default function DrawingCanvas({
         <Box>
           <Text
             fontWeight="bold"
-            color="#70563d"
+            color="#3d4270"
             mb={2}
           >
             ペンの色
@@ -491,7 +491,7 @@ export default function DrawingCanvas({
                   cursor: "pointer",
                   border:
                     color === item
-                      ? "3px solid #806448"
+                      ? "3px solid #ffffff"
                       : "2px solid #dddddd",
                 }}
               />
@@ -518,7 +518,7 @@ export default function DrawingCanvas({
         <Box>
           <Text
             fontWeight="bold"
-            color="#70563d"
+            color="#3d4070"
             mb={2}
           >
             線の太さ：{brushSize}px
@@ -538,7 +538,7 @@ export default function DrawingCanvas({
             }
             style={{
               width: "100%",
-              accentColor: "#806448",
+              accentColor: "#4c4880",
             }}
           />
         </Box>
@@ -546,11 +546,11 @@ export default function DrawingCanvas({
         {/* 採用ボタン */}
         <Button
           type="button"
-          bg="#806448"
+          bg="#544880"
           color="white"
           size="lg"
           _hover={{
-            bg: "#694f38",
+            bg: "#383f69",
           }}
           onClick={handleSave}
         >
@@ -560,7 +560,7 @@ export default function DrawingCanvas({
         {message && (
           <Text
             fontSize="sm"
-            color="#70563d"
+            color="#3d4970"
             role="status"
           >
             {message}

@@ -312,7 +312,7 @@ export default function DiaryForm({
       p={{ base: 5, md: 8 }}
       borderRadius="xl"
       border="1px solid"
-      borderColor="#e5dccd"
+      borderColor="#cde3e5"
       boxShadow="sm"
     >
       <form onSubmit={handleSubmit}>
@@ -335,7 +335,7 @@ export default function DiaryForm({
               }
               required
               disabled={textLocked}
-              borderColor="#d9cfc0"
+              borderColor="#c0d2d9"
             />
           </Box>
 
@@ -357,7 +357,7 @@ export default function DiaryForm({
               required
               disabled={textLocked}
               placeholder="今日の出来事"
-              borderColor="#d9cfc0"
+              borderColor="#c0ccd9"
             />
 
             <Text
@@ -468,14 +468,14 @@ export default function DiaryForm({
           <Box>
             <Text
               fontWeight="bold"
-              color="#70563d"
+              color="#3d4d70"
               mb={3}
             >
-              🎨 今日の絵（任意）
+              お絵描き（任意）
             </Text>
 
             <Text
-              color="#8a7968"
+              color="#6c688a"
               fontSize="sm"
               mb={4}
             >
@@ -490,7 +490,7 @@ export default function DiaryForm({
             {selectedDrawing && (
               <Text
                 mt={4}
-                color="#70563d"
+                color="#3e3d70"
                 fontSize="sm"
               >
                 描いた絵を採用しました。
@@ -501,13 +501,13 @@ export default function DiaryForm({
             {displayImageUrl && (
               <Box
                 mt={4}
-                bg="#f7f3e9"
+                bg="#e9eff7"
                 p={4}
                 borderRadius="lg"
               >
                 <Text
                   fontWeight="bold"
-                  color="#70563d"
+                  color="#3d5770"
                   mb={3}
                 >
                   {selectedDrawing
@@ -652,8 +652,8 @@ export default function DiaryForm({
               <Button
                 asChild
                 variant="outline"
-                color="#806448"
-                borderColor="#d9cfc0"
+                color="#484980"
+                borderColor="#c0c4d9"
               >
                 <Link
                   href={
@@ -671,12 +671,12 @@ export default function DiaryForm({
 
             <Button
               type="submit"
-              bg="#806448"
+              bg="#484b80"
               color="white"
               loading={loading}
               disabled={loading}
               _hover={{
-                bg: "#694f38",
+                bg: "#383c69",
               }}
             >
               {createdDiaryId !== null

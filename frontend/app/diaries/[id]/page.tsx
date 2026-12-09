@@ -139,7 +139,7 @@ function DiaryDetail({ id }: { id: string }) {
           <Button
             asChild
             variant="ghost"
-            color="#806448"
+            color="#485780"
           >
             <Link href="/">
               ← 日記一覧へ戻る
@@ -149,7 +149,7 @@ function DiaryDetail({ id }: { id: string }) {
 
         <Heading
           size="2xl"
-          color="#48392b"
+          color="#2b3748"
         >
           日記の詳細
         </Heading>
@@ -162,9 +162,9 @@ function DiaryDetail({ id }: { id: string }) {
             gap={3}
             py={12}
           >
-            <Spinner color="#806448" />
+            <Spinner color="#486780" />
 
-            <Text color="#70563d">
+            <Text color="#3d5270">
               日記を読み込んでいます...
             </Text>
           </Flex>
@@ -210,9 +210,9 @@ function DiaryDetail({ id }: { id: string }) {
               ) : (
                 <Button
                   asChild
-                  bg="#806448"
+                  bg="#485d80"
                   color="white"
-                  _hover={{ bg: "#694f38" }}
+                  _hover={{ bg: "#384a69" }}
                 >
                   <Link
                     href={`/diaries/${diary.id}/edit`}

@@ -18,14 +18,14 @@ export default function NewDiaryPage() {
       <Box mb={8}>
         <Heading
           size="2xl"
-          color="#48392b"
+          color="#2b2f48"
           mb={2}
         >
           絵日記を書く
         </Heading>
 
-        <Text color="#8a7968">
-          今日の出来事や気持ちを記録しましょう。
+        <Text color="#68738a">
+          
         </Text>
       </Box>
 
